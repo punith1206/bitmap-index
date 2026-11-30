@@ -1,0 +1,10 @@
+{
+  "N": 1000000,
+  "C": 100,
+  "seed": 42,
+  "queries": 600,
+  "repetitions": 5,
+  "aggregation": "median",
+  "data": "synthetic uniform integers",
+  "timing_note": "correctness checked on first repetition; bitmap-array access count is not physical I/O"
+}

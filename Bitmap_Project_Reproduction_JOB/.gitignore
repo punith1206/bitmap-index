@@ -1,0 +1,5 @@
+data/
+__pycache__/
+*.pyc
+results/graphs/*.png
+results/graphs/*_summary.csv

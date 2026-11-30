@@ -1,0 +1,13 @@
+category,method,median_ms,mean_ms,min_ms,max_ms,result_count
+equality_2012,normal_sql,3.353,3.568,2.923,6.435,164307
+equality_2012,single_bitmap,3.253,3.24,2.491,3.977,164307
+equality_2012,two_component_bitmap,8.331,8.841,6.461,15.517,164307
+equality_2012,three_component_bitmap,9.787,9.901,7.678,15.966,164307
+short_range_2010_2012,normal_sql,3.618,4.091,3.365,12.07,466027
+short_range_2010_2012,single_bitmap,17.651,18.182,16.452,20.965,466027
+short_range_2010_2012,two_component_bitmap,15.742,16.524,14.859,21.744,466027
+short_range_2010_2012,three_component_bitmap,15.841,17.952,14.897,54.311,466027
+wide_range_1990_2000,normal_sql,3.865,3.836,3.427,4.484,390619
+wide_range_1990_2000,single_bitmap,17.502,17.731,16.688,22.238,390619
+wide_range_1990_2000,two_component_bitmap,16.091,16.32,15.404,18.681,390619
+wide_range_1990_2000,three_component_bitmap,19.896,21.513,18.271,52.183,390619
